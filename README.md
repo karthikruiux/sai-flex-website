@@ -7,7 +7,7 @@ Static site. Open `index.html` in a browser, or host the folder anywhere.
 1. Change text in `content.json` (phone, hours, clients, projects, reviews, social links).
 2. Run `node build.mjs`. It rewrites `index.html`.
 
-Styles live in `style.css`. Images live in `assets/`.
+Styles live in `style.css`. Animation lives in `motion.css` and `motion.js`; it switches off for visitors who prefer reduced motion. Images live in `assets/`.
 
 ## Before launch
 
