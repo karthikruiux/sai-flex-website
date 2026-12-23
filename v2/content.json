@@ -1,0 +1,21 @@
+{
+  "phone": "+91 97030 35607",
+  "whatsapp": "919703035607",
+  "email": "info@saiflexindia.com",
+  "address": ["Plot No. 12, Sai Complex,", "Banjara Hills, Hyderabad - 500034"],
+  "hours": ["Mon - Sat: 9:00 AM - 7:00 PM", "Sunday: Closed"],
+  "map": "https://www.google.com/maps/search/?api=1&query=17.4066996,78.3758572",
+  "social": {"facebook": "", "instagram": "", "youtube": "", "linkedin": ""},
+  "rating": "5.0", "projects": "250+", "years": "10+",
+  "clients": ["Client Logo", "CLIENT LOGO", "Client Logo", "Client Logo", "Client Logo", "client logo"],
+  "work": [
+    ["Sample Project", "Healthcare"], ["Sample Project", "Banking & Finance"], ["Sai Flex", "Own Brand"],
+    ["Sample Project", "Retail & Sports"], ["Sample Project", "Retail & Fashion"], ["Sample Project", "Hospitality"]
+  ],
+  "reviews": [
+    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"],
+    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"],
+    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"],
+    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"]
+  ]
+}
