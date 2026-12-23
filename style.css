@@ -40,3 +40,8 @@ dialog{margin:auto;border:0;border-radius:6px;padding:40px;max-width:min(560px,9
 @media(max-height:720px) and (min-width:1024px){.sv article{bottom:104px}.sv h3{font-size:min(5.5vw,13svh)}.sv p{margin:12px 0 14px}.hint{bottom:94px}#shop{height:46px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.pr{height:auto}.pr .pin{position:relative;height:auto;padding:190px 0 100px}.tw{overflow-x:auto}.tk:not(.ink),.hd4w{display:none}.tk.ink{position:static}.in li button span{font-stretch:100%}}
 .nogl .tool{display:none!important}.nogl .sv h3{font-stretch:110%!important}
+
+.tl{display:flex;gap:6px}.tl a{display:flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:46px;font-weight:650;text-decoration:none;white-space:nowrap;border-radius:6px}.tl a:hover{background:#ffc832}.tl svg{width:22px;height:22px;flex:none}.tl span{display:none}
+@media(min-width:1200px){.tl a{padding:0 10px}.tl span{display:block}.tl .x{display:none}}@media(min-width:1440px){.tl .x{display:block}}
+@media(max-width:1023px){.tl{margin-left:auto;gap:0}header #mb{margin-left:0;order:3}header{gap:4px}}@media(max-width:400px){header .lo img{width:142px}}
+nav a{white-space:nowrap}@media(min-width:1024px) and (max-width:1279px){nav{gap:18px}header{gap:16px}header .lo img{width:176px}}
