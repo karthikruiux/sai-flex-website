@@ -4,12 +4,12 @@ Static site. Open `index.html` in a browser, or host the folder anywhere.
 
 ## Edit
 
-1. Change text in `content.json` (phone, hours, clients, projects, reviews, social links).
-2. Run `node build.mjs`. It rewrites `index.html`.
+1. Change text in `content.json` (phone, hours, clients, projects, reviews).
+2. Run `npm install --no-save three@0.188 esbuild`, then `node build.mjs`. It rewrites `index.html`, `style.css` and `app.js`.
 
-Styles live in `style.css`. Animation lives in `motion.css` and `motion.js`; it switches off for visitors who prefer reduced motion. The 3D printer scene is `src/printer3d.js` (build command in its first line, needs `three` and `esbuild`). `v2/` and `v3/` keep earlier versions (the root page is v3).
+The home page is one 3D stage where the visitor's shop name is printed on six products. Edit `src/app.js`, `src/scene.js` or `src/style.css`, never the built files. Project pictures in `assets/` are renders from that 3D stage. Animation switches off for visitors who prefer reduced motion.
 
-`v4/` is the new design: one 3D stage where the visitor's shop name is printed on six products. Edit `content.json`, `src/v4-app.js`, `src/v4-scene.js` or `src/v4.css`, then run `node build-v4.mjs` (needs `three` and `esbuild`). Service and project pictures in `assets/` are renders from that 3D stage. Images live in `assets/`.
+`v2/` and `v3/` keep earlier versions. `v4/` forwards to the home page.
 
 ## Before launch
 
@@ -17,6 +17,6 @@ Styles live in `style.css`. Animation lives in `motion.css` and `motion.js`; it 
 - Confirm the rating, project count, years, address and hours.
 - Add privacy policy and terms text.
 
-Font: Figtree (OFL, see `assets/figtree-LICENSE.txt`). Icons: Lucide (see `icons/LICENSE.txt`).
+Fonts: Anybody and Figtree (OFL, see `assets/anybody-LICENSE.txt` and `assets/figtree-LICENSE.txt`). Icons: Lucide (see `icons/LICENSE.txt`).
 
 Logo files: `assets/logo.webp` (light backgrounds), `assets/logo-light.webp` (dark backgrounds), `assets/mark.webp`, `assets/icon.png`.

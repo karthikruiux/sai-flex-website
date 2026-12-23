@@ -1,4 +1,4 @@
-// v4: one 3D stage. Your shop name goes on six real products. Build: node build-v4.mjs
+// One 3D stage. Your shop name goes on six real products. Build: node build.mjs
 import * as T from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';

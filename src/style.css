@@ -1,5 +1,5 @@
-@font-face{font-family:Anybody;src:url(../assets/anybody.woff2) format('woff2');font-weight:100 900;font-stretch:50% 150%;font-display:swap}
-@font-face{font-family:Figtree;src:url(../assets/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:Anybody;src:url(assets/anybody.woff2) format('woff2');font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Figtree;src:url(assets/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
 :root{--k:#14161a;--y:#ffc60b;--m:#e5007e;--c:#00a3dc;--g:clamp(20px,3.4vw,64px)}*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--y);color:var(--k);font:500 clamp(16px,1.15vw,20px)/1.5 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%}body{overflow-x:clip}
 a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}ul,ol{list-style:none}img{display:block;max-width:100%}
