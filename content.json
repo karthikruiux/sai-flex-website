@@ -7,7 +7,8 @@
   "Manikonda, Hyderabad 500089"
  ],
  "hours": [
-  "10:00 AM - 11:00 PM"
+  "Mon - Sat: 10:00 AM - 11:00 PM",
+  "Sunday: 10:00 AM - 10:00 PM"
  ],
  "map": "https://www.google.com/maps?cid=16533281583131220642",
  "social": {
@@ -17,62 +18,46 @@
   "linkedin": ""
  },
  "rating": "5.0",
- "projects": "250+",
  "years": "10+",
  "clients": [
-  "Client Logo",
-  "CLIENT LOGO",
-  "Client Logo",
-  "Client Logo",
-  "Client Logo",
-  "client logo"
- ],
- "work": [
-  [
-   "Sample Project",
-   "Healthcare"
-  ],
-  [
-   "Sample Project",
-   "Banking & Finance"
-  ],
-  [
-   "Sai Flex",
-   "Own Brand"
-  ],
-  [
-   "Sample Project",
-   "Retail & Sports"
-  ],
-  [
-   "Sample Project",
-   "Retail & Fashion"
-  ],
-  [
-   "Sample Project",
-   "Hospitality"
-  ]
+  "Ujjivan Small Finance Bank",
+  "Peas in Pod",
+  "Connect & Cure",
+  "Supplementology",
+  "Nancy’s Baking Studio",
+  "Rani Rudramadevi Pictures",
+  "Crocheting India"
  ],
  "reviews": [
   [
-   "Sample text. Put a real customer review here, in their own words.",
-   "Customer Name",
-   "Company Name"
+   "I ordered a last minute banner for an exhibition.and the owner was very helpful. He was very quick and prompt. My banner was printed in an hour. The quality clarity is wonderful and was sent to my place via porter. Would recommend and would surely get back for anything else related to printing in future. Thankyou sir !!!",
+   "Garima Garg",
+   "Google review"
   ],
   [
-   "Sample text. Put a real customer review here, in their own words.",
-   "Customer Name",
-   "Company Name"
+   "Great experience! Excellent flex printing quality, beautiful finishing, and quick service. Very professional team. Definitely recommended .The flex design was neat, attractive, and professionally done. Timely delivery, friendly staff, and reasonable prices. Very happy with their work. Highly recommended",
+   "Revanth Adiandhra",
+   "Google review"
   ],
   [
-   "Sample text. Put a real customer review here, in their own words.",
-   "Customer Name",
-   "Company Name"
+   "Amazing service and printing quality. Absolutely loved the work👍",
+   "Nancy Baruva",
+   "Google review"
   ],
   [
-   "Sample text. Put a real customer review here, in their own words.",
-   "Customer Name",
-   "Company Name"
+   "Very fast service done work with in 30 mins and delivered",
+   "Google review",
+   ""
+  ],
+  [
+   "Great quality, fast delivery and installation",
+   "Google review",
+   ""
+  ],
+  [
+   "Very good service and staff behaviour .",
+   "Google review",
+   ""
   ]
  ],
  "services": [
@@ -182,11 +167,105 @@
  "photos": [
   {
    "f": "standee-supplementology",
-   "w": 900,
-   "h": 1283,
+   "w": 807,
+   "h": 1150,
    "s": "flex",
    "t": "Roll-up standee for Supplementology"
+  },
+  {
+   "f": "board-ujjivan",
+   "w": 1150,
+   "h": 462,
+   "s": "sign",
+   "t": "Branch board for Ujjivan Small Finance Bank, Manikonda"
+  },
+  {
+   "f": "preschool-peas-in-pod",
+   "w": 1150,
+   "h": 765,
+   "s": "flex",
+   "t": "Banners and gate boards for Peas in Pod preschool"
+  },
+  {
+   "f": "stickers-nancys-baking",
+   "w": 958,
+   "h": 1150,
+   "s": "vinyl",
+   "t": "Round stickers for Nancy’s Baking Studio"
+  },
+  {
+   "f": "glass-connect-cure",
+   "w": 1150,
+   "h": 757,
+   "s": "vinyl",
+   "t": "Glass graphics for Connect & Cure physiotherapy"
+  },
+  {
+   "f": "lit-board-dakshina",
+   "w": 1150,
+   "h": 1141,
+   "s": "sign",
+   "t": "Lit board for Dakshina Sangeetha Vibhavam music classes"
+  },
+  {
+   "f": "board-rani-rudramadevi",
+   "w": 1150,
+   "h": 746,
+   "s": "sign",
+   "t": "Name board for Rani Rudramadevi Pictures"
+  },
+  {
+   "f": "standee-peas-in-pod",
+   "w": 918,
+   "h": 1150,
+   "s": "flex",
+   "t": "Welcome standee for Peas in Pod preschool"
+  },
+  {
+   "f": "banner-crocheting-india",
+   "w": 1150,
+   "h": 448,
+   "s": "flex",
+   "t": "Exhibition banner for Crocheting India"
+  },
+  {
+   "f": "christmas-backdrop",
+   "w": 1150,
+   "h": 647,
+   "s": "flex",
+   "t": "Christmas stage backdrop"
   }
  ],
- "reviewsLink": "https://www.google.com/maps?cid=16533281583131220642"
+ "reviewsLink": "https://www.google.com/maps?cid=16533281583131220642",
+ "openingHours": [
+  "Mo-Sa 10:00-23:00",
+  "Su 10:00-22:00"
+ ],
+ "reviewCount": "126",
+ "street": [
+  [
+   "Healthcare",
+   "Shop board"
+  ],
+  [
+   "Banking",
+   "Branch board"
+  ],
+  [
+   "Sai Flex",
+   "Our own board"
+  ],
+  [
+   "Sports shop",
+   "Shop board"
+  ],
+  [
+   "Fashion",
+   "3D letters"
+  ],
+  [
+   "Hotel",
+   "Name board"
+  ]
+ ]
 }
