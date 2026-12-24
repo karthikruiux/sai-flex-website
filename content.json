@@ -21,9 +21,14 @@
  "years": "10+",
  "clients": [
   "Ujjivan Small Finance Bank",
+  "Mysa Kitchen",
+  "Swaadesh Naturals",
   "Peas in Pod",
+  "Venus Elitex Boutique",
+  "Nail Club",
   "Connect & Cure",
   "Supplementology",
+  "Ameyaa Social",
   "Nancy’s Baking Studio",
   "Rani Rudramadevi Pictures",
   "Crocheting India"
@@ -166,13 +171,6 @@
  ],
  "photos": [
   {
-   "f": "standee-supplementology",
-   "w": 807,
-   "h": 1150,
-   "s": "flex",
-   "t": "Roll-up standee for Supplementology"
-  },
-  {
    "f": "board-ujjivan",
    "w": 1150,
    "h": 462,
@@ -180,11 +178,18 @@
    "t": "Branch board for Ujjivan Small Finance Bank, Manikonda"
   },
   {
-   "f": "preschool-peas-in-pod",
+   "f": "letters-mysa-swaadesh",
+   "w": 711,
+   "h": 482,
+   "s": "acrylic",
+   "t": "Lit 3D letters for Mysa Kitchen and Swaadesh Naturals"
+  },
+  {
+   "f": "lit-board-dakshina",
    "w": 1150,
-   "h": 765,
-   "s": "flex",
-   "t": "Banners and gate boards for Peas in Pod preschool"
+   "h": 1141,
+   "s": "sign",
+   "t": "Lit board for Dakshina Sangeetha Vibhavam music classes"
   },
   {
    "f": "stickers-nancys-baking",
@@ -194,6 +199,27 @@
    "t": "Round stickers for Nancy’s Baking Studio"
   },
   {
+   "f": "preschool-peas-in-pod",
+   "w": 1150,
+   "h": 765,
+   "s": "flex",
+   "t": "Banners and gate boards for Peas in Pod preschool"
+  },
+  {
+   "f": "board-venus-elitex",
+   "w": 1150,
+   "h": 747,
+   "s": "sign",
+   "t": "Shop board for Venus Elitex Boutique"
+  },
+  {
+   "f": "standee-alphaberine",
+   "w": 559,
+   "h": 1150,
+   "s": "flex",
+   "t": "AlphaBerine roll-up standee for Supplementology"
+  },
+  {
    "f": "glass-connect-cure",
    "w": 1150,
    "h": 757,
@@ -201,11 +227,32 @@
    "t": "Glass graphics for Connect & Cure physiotherapy"
   },
   {
-   "f": "lit-board-dakshina",
-   "w": 1150,
-   "h": 1141,
+   "f": "lit-board-nail-club",
+   "w": 451,
+   "h": 1150,
    "s": "sign",
-   "t": "Lit board for Dakshina Sangeetha Vibhavam music classes"
+   "t": "Lit board for Nail Club by Srinidhi"
+  },
+  {
+   "f": "welcome-house-warming",
+   "w": 1150,
+   "h": 756,
+   "s": "flex",
+   "t": "Welcome board for a house warming party"
+  },
+  {
+   "f": "poster-ameyaa-social",
+   "w": 831,
+   "h": 1150,
+   "s": "flex",
+   "t": "Event board for two years of Ameyaa Social"
+  },
+  {
+   "f": "standee-supplementology",
+   "w": 807,
+   "h": 1150,
+   "s": "flex",
+   "t": "Roll-up standee for Supplementology"
   },
   {
    "f": "board-rani-rudramadevi",
@@ -234,6 +281,20 @@
    "h": 647,
    "s": "flex",
    "t": "Christmas stage backdrop"
+  },
+  {
+   "f": "print-elephant-pattern",
+   "w": 647,
+   "h": 1150,
+   "s": "vinyl",
+   "t": "Elephant pattern coming off our printer"
+  },
+  {
+   "f": "welcome-pellikoduku",
+   "w": 1150,
+   "h": 558,
+   "s": "flex",
+   "t": "Welcome boards for a Pellikoduku ceremony"
   }
  ],
  "reviewsLink": "https://www.google.com/maps?cid=16533281583131220642",
