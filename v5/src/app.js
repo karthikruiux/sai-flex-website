@@ -1,6 +1,7 @@
 import {world,cl,mix,ss} from './world.js';
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=document.documentElement,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const cv=$('#world'),steps=$$('#services article'),ps=$$('#process li'),jobs=$$('.jobs button'),q=$('#quote'),f=$('#qf');
+import {$,$$,rm,ui} from '../../src/ui.js';
+const root=document.documentElement;
+const cv=$('#world'),steps=$$('#services article'),ps=$$('#process li'),jobs=$$('.jobs button'),q=$('#quote');
 let X=null,G=null,y=scrollY,trail=[],job=-1,look={x:0,y:0,s:1},drag=null,vis=true;const top=e=>e.getBoundingClientRect().top+scrollY;
 /* where the camera stands: focus point, how wide the view is */
 const HOME={f:[-4.4,3,-1],s:16.5},SV=[{f:[-17.6,5.4,-1],s:12.5,gx:-2.5},{f:[-4.4,3.6,-.5],s:10.5,gx:8},{f:[-1.4,2.4,2],s:11.5,gx:13},{f:[10.4,4.6,-2.5],s:13,gx:26.5},{f:[21.6,4.4,-1],s:12.5,gx:34},{f:[31.2,2.6,0],s:11.5,gx:43}];
@@ -37,11 +38,7 @@ const wk=$('#work');wk.addEventListener('pointerdown',e=>{if(e.pointerType=='tou
 const tr=$$('.trades button');let cur=-1;const trade=i=>{if(i==cur||!X)return;cur=i;const b=tr[i];tr.forEach((e,n)=>e.setAttribute('aria-pressed',n==i));X.setTrade(b.dataset.ind,b.dataset.c,b.dataset.b,JSON.parse(b.dataset.i));$('#tq').dataset.ind=b.dataset.ind;$('#tq').textContent='Quote for '+b.dataset.ind.toLowerCase();kick()};
 tr.forEach((b,i)=>{b.onclick=()=>trade(i);b.onpointerenter=e=>{if(e.pointerType=='mouse')trade(i)};b.onfocus=()=>trade(i)});
 /* menu, dialogs, quote */
-const nav=$('nav'),mb=$('#mb'),shut=()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)};mb.onclick=()=>mb.setAttribute('aria-expanded',nav.classList.toggle('open'));addEventListener('keydown',e=>{if(e.key=='Escape'&&nav.classList.contains('open')){shut();mb.focus()}});
-let ind='';document.addEventListener('click',e=>{const t=e.target.closest('a,button');if(!t)return;if(t.closest('nav'))shut();if(t.dataset.d)$('#d-'+t.dataset.d).showModal();if(t.matches('.cx'))t.closest('dialog').close();
-if(t.hash=='#services'){e.preventDefault();scrollTo({top:G.sv+G.sb*.5,behavior:rm?'auto':'smooth'})}
-if(t.dataset.svc!=null||t.id=='tq'){e.preventDefault();if(t.dataset.svc)f.service.value=t.dataset.svc;if(t.dataset.ind){ind=t.dataset.ind;$('.for').textContent='Industry: '+ind}q.scrollIntoView({behavior:rm?'auto':'smooth',block:'end'});f.name.focus({preventScroll:true})}});
-f.onsubmit=e=>{e.preventDefault();const m=['Hi Sai Flex, I need a quote.','Name: '+f.name.value,'Phone: '+f.phone.value,'Service: '+f.service.value];if(ind)m.push('Industry: '+ind);open(f.dataset.wa+'?text='+encodeURIComponent(m.join('\n')),'_blank','noopener')};
+ui();document.addEventListener('click',e=>{const t=e.target.closest('a');if(t&&t.hash=='#services'&&t.pathname==location.pathname){e.preventDefault();scrollTo({top:G.sv+G.sb*.5,behavior:rm?'auto':'smooth'})}});
 const img=s=>new Promise(d=>{const i=new Image();i.onload=()=>d(i);i.onerror=()=>d(null);i.src=s});
 (async()=>{const fonts=Promise.all(['800 expanded 100px "Anek Telugu"','800 100px "Anek Telugu"','800 condensed 100px "Anek Telugu"'].map(k=>document.fonts.load(k)));const [logo,logoLight]=await Promise.all([img(cv.dataset.a+'logo.webp'),img(cv.dataset.a+'logo-light.webp'),Promise.race([fonts,new Promise(d=>setTimeout(d,2500))]).catch(()=>{})]);
 try{X=await world(cv,{logo,logoLight,shot:window.SHOT});root.classList.add('gl')}catch(e){root.classList.add('nogl');console.warn('3D unavailable:',e.message)}

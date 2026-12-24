@@ -1,21 +1,192 @@
 {
-  "phone": "+91 73309 28807",
-  "whatsapp": "917330928807",
-  "email": "info@saiflexindia.com",
-  "address": ["Plot No. 12, Sai Complex,", "Banjara Hills, Hyderabad - 500034"],
-  "hours": ["Mon - Sat: 9:00 AM - 7:00 PM", "Sunday: Closed"],
-  "map": "https://www.google.com/maps/search/?api=1&query=17.4066996,78.3758572",
-  "social": {"facebook": "", "instagram": "", "youtube": "", "linkedin": ""},
-  "rating": "5.0", "projects": "250+", "years": "10+",
-  "clients": ["Client Logo", "CLIENT LOGO", "Client Logo", "Client Logo", "Client Logo", "client logo"],
-  "work": [
-    ["Sample Project", "Healthcare"], ["Sample Project", "Banking & Finance"], ["Sai Flex", "Own Brand"],
-    ["Sample Project", "Retail & Sports"], ["Sample Project", "Retail & Fashion"], ["Sample Project", "Hospitality"]
+ "phone": "+91 73309 28807",
+ "whatsapp": "917330928807",
+ "email": "info@saiflexindia.com",
+ "address": [
+  "Marrichettu, Employees Colony,",
+  "Manikonda, Hyderabad 500089"
+ ],
+ "hours": [
+  "10:00 AM - 11:00 PM"
+ ],
+ "map": "https://www.google.com/maps?cid=16533281583131220642",
+ "social": {
+  "facebook": "",
+  "instagram": "",
+  "youtube": "",
+  "linkedin": ""
+ },
+ "rating": "5.0",
+ "projects": "250+",
+ "years": "10+",
+ "clients": [
+  "Client Logo",
+  "CLIENT LOGO",
+  "Client Logo",
+  "Client Logo",
+  "Client Logo",
+  "client logo"
+ ],
+ "work": [
+  [
+   "Sample Project",
+   "Healthcare"
   ],
-  "reviews": [
-    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"],
-    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"],
-    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"],
-    ["Sample text. Put a real customer review here, in their own words.", "Customer Name", "Company Name"]
+  [
+   "Sample Project",
+   "Banking & Finance"
+  ],
+  [
+   "Sai Flex",
+   "Own Brand"
+  ],
+  [
+   "Sample Project",
+   "Retail & Sports"
+  ],
+  [
+   "Sample Project",
+   "Retail & Fashion"
+  ],
+  [
+   "Sample Project",
+   "Hospitality"
   ]
+ ],
+ "reviews": [
+  [
+   "Sample text. Put a real customer review here, in their own words.",
+   "Customer Name",
+   "Company Name"
+  ],
+  [
+   "Sample text. Put a real customer review here, in their own words.",
+   "Customer Name",
+   "Company Name"
+  ],
+  [
+   "Sample text. Put a real customer review here, in their own words.",
+   "Customer Name",
+   "Company Name"
+  ],
+  [
+   "Sample text. Put a real customer review here, in their own words.",
+   "Customer Name",
+   "Company Name"
+  ]
+ ],
+ "services": [
+  {
+   "id": "flex",
+   "name": "Flex Printing",
+   "line": "High quality flex for any space.",
+   "use": [
+    "Shop fronts",
+    "Events and functions",
+    "Offers and sales",
+    "Hoardings"
+   ],
+   "send": [
+    "Width and height",
+    "Indoors or outdoors",
+    "How many you need",
+    "Your logo or artwork"
+   ]
+  },
+  {
+   "id": "sign",
+   "name": "Sign Boards",
+   "line": "ACP, LED, acrylic and 3D signage solutions.",
+   "use": [
+    "Shop name boards",
+    "Office and clinic boards",
+    "Lit boards for night",
+    "Direction boards"
+   ],
+   "send": [
+    "A photo of the shop front",
+    "Width and height",
+    "Lit or unlit",
+    "Name and logo"
+   ]
+  },
+  {
+   "id": "vehicle",
+   "name": "Vehicle Branding",
+   "line": "Get your brand noted on the move.",
+   "use": [
+    "Delivery vans",
+    "Autos and cars",
+    "Buses",
+    "Event vehicles"
+   ],
+   "send": [
+    "Vehicle make and model",
+    "Photos from all sides",
+    "Full or part cover",
+    "Your logo and phone number"
+   ]
+  },
+  {
+   "id": "wall",
+   "name": "Wall Graphics",
+   "line": "Creative graphics for interiors and exteriors.",
+   "use": [
+    "Shops and showrooms",
+    "Offices",
+    "Schools",
+    "Restaurants"
+   ],
+   "send": [
+    "A photo of the wall",
+    "Width and height",
+    "Inside or outside",
+    "Your picture or idea"
+   ]
+  },
+  {
+   "id": "acrylic",
+   "name": "Acrylic Letters",
+   "line": "Premium 3D letters for a bold brand presence.",
+   "use": [
+    "Reception walls",
+    "Shop names",
+    "Office logos",
+    "Building names"
+   ],
+   "send": [
+    "The exact wording",
+    "Letter height",
+    "Colour or finish",
+    "Where they go up"
+   ]
+  },
+  {
+   "id": "vinyl",
+   "name": "Vinyl Printing",
+   "line": "Durable prints for multiple surfaces.",
+   "use": [
+    "Glass and windows",
+    "Product stickers",
+    "Floors and counters",
+    "Doors and panels"
+   ],
+   "send": [
+    "The surface it goes on",
+    "Size and shape",
+    "How many you need",
+    "Your artwork"
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "f": "standee-supplementology",
+   "w": 900,
+   "h": 1283,
+   "s": "flex",
+   "t": "Roll-up standee for Supplementology"
+  }
+ ],
+ "reviewsLink": "https://www.google.com/maps?cid=16533281583131220642"
 }

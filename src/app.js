@@ -1,5 +1,6 @@
 import {stage,cl,mix,ss} from './scene.js';
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=document.documentElement,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+import {$,$$,rm,ui} from './ui.js';
+const root=document.documentElement;
 const cv=$('#stage'),svc=$('#services'),items=$$('.sv article'),pr=$('#process'),track=$('.tk'),ink=$('.tk.ink'),ind=$$('.in li button'),qs=$('#quote'),tool=$('.tool'),bg=$('.bg'),nums=$$('.nu b');
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),COL=['#ffc60b','#00a3dc','#101216','#ffc60b','#d5dade','#e5007e','#ffffff'].map(hex);
 let S3=null,G={},shop='';const top=e=>{let t=0;while(e){t+=e.offsetTop;e=e.offsetParent}return t};
@@ -34,11 +35,7 @@ const inp=$('#shop');let tt;const setName=v=>{shop=v.trim().slice(0,22);$$('[dat
 inp.addEventListener('input',()=>{clearTimeout(tt);tt=setTimeout(()=>{setName(inp.value);if(S3&&!rm)S3.gust()},140)});tool.addEventListener('submit',e=>{e.preventDefault();setName(inp.value);inp.blur();if(scrollY<G.sv-20)scrollTo({top:G.sv+(G.svh-G.h)/12,behavior:rm?'auto':'smooth'})});
 $$('.sw input').forEach(b=>b.onchange=()=>{S3&&S3.set(null,+b.value,true);kick();if(S3&&!rm)S3.gust()});
 /* menu, dialogs, quote */
-const nav=$('nav'),mb=$('#mb');mb.onclick=()=>mb.setAttribute('aria-expanded',nav.classList.toggle('open'));addEventListener('keydown',e=>{if(e.key=='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.focus()}});
-const f=$('#qf');let industry='';document.addEventListener('click',e=>{const t=e.target.closest('a,button');if(t&&t.matches('nav a')){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}if(!t)return;if(t.dataset.d)$('#d-'+t.dataset.d).showModal();if(t.matches('.cx'))t.closest('dialog').close();
-if(t.dataset.go!=null){e.preventDefault();scrollTo({top:G.sv+(G.svh-G.h)*(+t.dataset.go+.5)/6,behavior:rm?'auto':'smooth'})}
-if(t.dataset.svc||t.dataset.ind){e.preventDefault();if(t.dataset.svc)f.service.value=t.dataset.svc;if(t.dataset.ind){industry=t.dataset.ind;$('.for').textContent='For: '+industry}qs.scrollIntoView({behavior:rm?'auto':'smooth',block:'end'});f.name.focus({preventScroll:true})}});
-f.onsubmit=e=>{e.preventDefault();const m=['Hi Sai Flex, I need a quote.','Name: '+f.name.value,'Phone: '+f.phone.value,'Service: '+f.service.value];if(industry)m.push('Industry: '+industry);if(shop)m.push('Name on the print: '+shop);open(f.dataset.wa+'?text='+encodeURIComponent(m.join('\n')),'_blank','noopener')};
+ui({more:()=>shop&&'Name on the print: '+shop});
 /* posters: drag the wall */
 const rail=$('.rail');let dr=null;rail.addEventListener('pointerdown',e=>{if(e.pointerType=='touch'||e.button)return;dr={x:e.clientX,s:rail.scrollLeft}});addEventListener('pointermove',e=>{if(dr){rail.scrollLeft=dr.s-(e.clientX-dr.x);rail.classList.add('dr')}});addEventListener('pointerup',()=>{dr=null;rail.classList.remove('dr')});
 const sway=()=>{const v=cl((rail.scrollLeft-(rail._l||0))*.35,-14,14);rail._l=rail.scrollLeft;rail.style.setProperty('--v',v+'deg');clearTimeout(rail._t);rail._t=setTimeout(()=>rail.style.setProperty('--v','0deg'),70)};if(!rm)rail.addEventListener('scroll',sway,{passive:true});
